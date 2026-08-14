@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "drawdown"
+    },
+    "trial_name": "drawdown__6ByX6XT",
+    "trials_dir": "jobs/2026-08-13__22-08-47",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-sonnet-4-5"
+    },
+    "job_id": "e3c4397d-e781-40ed-b170-75c7145b9ed5"
+}
