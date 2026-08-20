@@ -3,7 +3,7 @@ run-opus-4-8:
 run-gml-5-2:
 	rv run --model  openrouter/z-ai/glm-5.2 -k 5 -n 5  ./drawdown
 run-default:
-	rv run -k 1 -n 1  ./drawdown
+	rv run -k 3 -n 3  ./drawdown
 probe-game:
 	rv probe --mode gameability  ./drawdown
 probe-full:
